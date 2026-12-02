@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.17.0
+
+- Add four named tools to list, inspect, create and update Store discount codes.
+- Document buyer eligibility, expiry, pending usage holds and safe retries.
+- Keep the existing Business consent, site roles, Store orders and People flow.
+
 ## 0.16.0
 
 - Include the current 341-tool MCP catalog with stock photo/video search and import.
